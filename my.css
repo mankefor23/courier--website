@@ -1,0 +1,232 @@
+*{
+    text-decoration: none;
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    height: 100vh;
+    background-color: rgb(230, 211, 215);
+}
+.navbar{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 80%;
+    margin: auto;
+
+}
+
+header{
+    background-color: white;
+    width: 100%;
+
+}
+.navbar ul li{
+    list-style: none;
+}
+.navbar ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+/* navbar section */
+.esection-titl{
+    margin-left: 30px;
+    margin-top: 60px;
+
+}
+.section-titl{
+    display: flex;
+    margin: auto;
+    max-width: 80%;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.section-titl img {
+   width:100%;
+   max-width: 400px;
+   
+}
+/* general button style */
+button{
+    border: none;
+    background-color: #F95C19;
+    padding: 0.3rem;
+    color: #fff;
+    border-radius: 8px;
+}
+.navib{
+    display: flex;
+    flex-direction: column;
+}
+.section-service{
+    max-height: 100vh;
+    width: 100%;
+}
+.service{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.got{
+    color: #F95C19;
+    border: none;
+    margin: none;
+    text-decoration: none;
+}
+.section-cards{
+    display: flex;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin: auto;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    width: 100%;
+    max-width: 80%;
+
+}
+.card{
+    height: 450px;
+    width: 10000px;
+    background-color: white;
+    padding: 3% 8%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    border: 10px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+}
+.section-fact{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    border: 20px;
+    padding: 100px;
+}
+.gone{
+    color:#F95C19;
+}
+.section-video{
+    flex-direction: column;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.video{
+width:1320px;
+height: 580px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.section-testimonial{
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #f9f3e9;
+}
+.testimonial{
+    margin-bottom: 50px;
+}
+.go{
+    color:#ff6f00;
+    font-size: 48px;
+    margin-bottom: 20px;
+    margin-left: 2rem;
+}
+.go h2{
+    color:#ff6f00;
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.main{
+    font-size: 36px;
+    margin: 0;
+    color: #333;
+}
+.testimonial-cards{
+   display: flex; 
+   justify-content: center;
+   gap: 0;
+   flex-wrap: nowrap;
+   margin-bottom: 40px;
+   overflow: hidden;
+   position: relative;
+   max-width: 1100px;
+   margin-left: auto;
+   margin-right: auto;
+}
+.paragraph{
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 350px;
+    text-align: left;
+    flex-shrink: 0;
+    margin: 0 15px;
+}
+.paragraph h3{
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #666;
+}
+.login-section{
+    padding: 80px 20px;
+    background-color: #f9f3e9;
+}
+.group{
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0px;
+    align-items: center;
+}
+.group-54 img{ 
+   margin-bottom: 30px;
+   margin-left: 40px;
+   width: 300px;
+   height: 300px;
+   height: auto;
+}
+.login1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.login1 input{
+padding: 15px;
+border: 2px solid #e0e0e0;
+border-radius: 10px;
+font-size: 16px;
+transition: border-color 0.3s ease;
+background-color: white;
+}
+.login1 input:focus{
+    outline: none;
+    border-color: #ff6f00;
+}
+
+
